@@ -60,7 +60,7 @@ from fixed text in the code.
 Needs Node.js 20 or later. There are no dependencies.
 
 ```sh
-npm install -g github:hamzaahmadaslam/wporg-forum-triage
+npm install -g @hamzaahmadaslam/wporg-forum-triage
 ```
 
 ## Usage

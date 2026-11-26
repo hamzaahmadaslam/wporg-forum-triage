@@ -1,5 +1,5 @@
 {
-  "name": "wporg-forum-triage",
+  "name": "@hamzaahmadaslam/wporg-forum-triage",
   "version": "1.0.0",
   "description": "Sorts a WordPress.org plugin's support threads into bugs, how-to questions, feature requests, conflicts, praise and spam, and lists the ones waiting for the author's reply, using TypeSafe's Jev model.",
   "type": "module",
@@ -31,8 +31,11 @@
     "type": "git",
     "url": "git+https://github.com/hamzaahmadaslam/wporg-forum-triage.git"
   },
-  "homepage": "https://github.com/hamzaahmadaslam/wporg-forum-triage#readme",
+  "homepage": "https://hamzaahmadaslam.com/open-source/wporg-forum-triage",
   "bugs": {
     "url": "https://github.com/hamzaahmadaslam/wporg-forum-triage/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
